@@ -35,7 +35,9 @@ Aplikasi dashboard interaktif berbasis **Streamlit dan Python** untuk mendukung 
 ├── dataset_gabungan_bersih.csv   # Dataset asli penelitian (read-only)
 ├── hasil_eksperimen_jaic.xlsx    # Hasil evaluasi, CM, baseline, & permutation importance terbaru (read-only)
 ├── semua_model/                  # 8 model .pkl & metadata.json terbaru (read-only)
-├── backup_v1/                    # Arsip file eksperimen & model versi sebelumnya
+├── notebooks/
+│   └── eksperimen_rf_xgboost_emas_antam.ipynb  # Notebook Google Colab (preprocessing, training RF & XGBoost, evaluasi, Permutation Importance)
+├── backup_v1/                    # Arsip file eksperimen & model versi sebelumnya (di-ignore Git)
 ├── database/
 │   └── db.py                     # Modul SQLite (data_historis & riwayat_prediksi)
 ├── pages/
