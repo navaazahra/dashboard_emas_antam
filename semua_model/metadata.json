@@ -1,0 +1,33 @@
+{
+    "fitur_skenario": {
+        "S1": [
+            "Gold Price"
+        ],
+        "S2": [
+            "Gold Price",
+            "DCOILBRENTEU"
+        ],
+        "S3": [
+            "Gold Price",
+            "DCOILBRENTEU",
+            "Kurs"
+        ],
+        "S4": [
+            "Gold Price",
+            "DCOILBRENTEU",
+            "Kurs",
+            "DFF"
+        ]
+    },
+    "kelas": [
+        "Down",
+        "Up"
+    ],
+    "tanggal_batas": "2025-04-07 00:00:00",
+    "jumlah_training": 1379,
+    "jumlah_testing": 395,
+    "tanggal_training_awal": "2020-01-03 00:00:00",
+    "tanggal_training_akhir": "2025-04-04 00:00:00",
+    "tanggal_testing_awal": "2025-04-07 00:00:00",
+    "tanggal_testing_akhir": "2026-08-13 00:00:00"
+}
