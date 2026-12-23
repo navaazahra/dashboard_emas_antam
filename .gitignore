@@ -13,6 +13,9 @@ data/*.db
 data/*.sqlite
 data/*.sqlite3
 
+# Model biner hasil pelatihan (dihasilkan ulang dari notebooks/eksperimen_rf_xgboost_emas_antam.ipynb)
+semua_model/*.pkl
+
 # Arsip backup lokal & arsip zip (isi sudah diekstrak ke semua_model/ & root)
 backup_v1/
 *.zip

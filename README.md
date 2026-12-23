@@ -34,7 +34,7 @@ Aplikasi dashboard interaktif berbasis **Streamlit dan Python** untuk mendukung 
 ├── README.md                     # Dokumentasi aplikasi
 ├── dataset_gabungan_bersih.csv   # Dataset asli penelitian (read-only)
 ├── hasil_eksperimen_jaic.xlsx    # Hasil evaluasi, CM, baseline, & permutation importance terbaru (read-only)
-├── semua_model/                  # 8 model .pkl & metadata.json terbaru (read-only)
+├── semua_model/                  # metadata.json (+ tempat 8 model .pkl lokal yang di-ignore Git; dapat direproduksi dari notebooks/)
 ├── notebooks/
 │   └── eksperimen_rf_xgboost_emas_antam.ipynb  # Notebook Google Colab (preprocessing, training RF & XGBoost, evaluasi, Permutation Importance)
 ├── backup_v1/                    # Arsip file eksperimen & model versi sebelumnya (di-ignore Git)
@@ -103,4 +103,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-> **Catatan Kompatibilitas Model**: Model Random Forest pada `semua_model/` dilatih dengan `scikit-learn==1.6.1`. Gunakan versi sesuai `requirements.txt` agar deserialisasi model berjalan optimal tanpa peringatan versi.
+> **Catatan Model `.pkl` & Kompatibilitas**: Demi praktik keamanan dan efisiensi ukuran repositori publik, delapan file biner model (`semua_model/*.pkl`) tidak disertakan pada GitHub dan dapat direproduksi sepenuhnya dengan menjalankan notebook [eksperimen_rf_xgboost_emas_antam.ipynb](notebooks/eksperimen_rf_xgboost_emas_antam.ipynb) lalu menempatkan kedelapan file `.pkl` tersebut ke folder `semua_model/`. Model Random Forest dilatih dengan `scikit-learn==1.6.1`. Gunakan versi sesuai `requirements.txt` agar deserialisasi model berjalan optimal tanpa peringatan versi.
