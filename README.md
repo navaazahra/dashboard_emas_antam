@@ -41,7 +41,8 @@ Aplikasi dashboard interaktif berbasis **Streamlit dan Python** untuk mendukung 
 ├── semua_model/
 │   └── metadata.json                           # Metadata fitur skenario & split kronologis (model .pkl lokal di-ignore Git)
 ├── notebooks/
-│   └── eksperimen_rf_xgboost_emas_antam.ipynb  # Notebook Google Colab (preprocessing, training RF & XGBoost, evaluasi, Permutation Importance)
+│   ├── eksperimen_rf_xgboost_emas_antam.ipynb  # Notebook eksperimen utama (preprocessing, training RF & XGBoost, evaluasi, Permutation Importance)
+│   └── tuning_dan_uji_signifikansi_jaic.ipynb  # Notebook validasi tambahan (walk-forward hyperparameter tuning, uji McNemar, & analisis pergeseran distribusi)
 ├── database/
 │   └── db.py                                   # Modul SQLite (tabel data_historis & riwayat_prediksi)
 ├── pages/
